@@ -1,105 +1,79 @@
-<div id="header" align="center">
+<div align="center">
   <img src="https://media.giphy.com/media/WjfaoYXUwFViqbK66M/giphy.gif" width="285"/>
 </div>
-<h1 align="center">
-Hi there, this is Yazhuo Cao! 👋
-</h1>
 
-<!-- <div align="center">
-  <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api?username=gloc99&count_private=true&show_icons=true&hide_border=true&hide_title=true&line_height=30&theme=buefy" />
-</div>  -->
+<h1 align="center">Hi there! 👋</h1>
 
-<!-- <div align="center">
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com?user=GloC99&theme=buefy&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="mystreak"/>
-</div> -->
-
-
-
-<!-- <div align="center">
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=gloc99&hide_border=true&theme=tokyonight_duo" alt="mystreak"/>
-</div> -->
-
-
-
-<!--
-<div align="center">
-  <img align="center" src="https://activity-graph.herokuapp.com/graph?username=gloc99&theme=minimal&hide_border=true&area=true&hide_title=true&bg_color=white"/>
-</div>
--->
-<!-- 
-<div align="center">
-  <img height=150 align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=gloc99&layout=compact&hide=html&langs_count=10&theme=buefy&" />
-</div> -->
-
-<h1 align="center">
-  About Me
-</h1>
+<h1 align="center">About Me</h1>
 
 <p align="center">
- MEng Computer Science - First Class with Honors - University of Manchester 
-</p>
-  <br><br/>
- <div id="header" align="center">
-   <a href="https://www.manchester.ac.uk"><img src="https://media.giphy.com/media/7OQpC4XSFSNpuyCDNU/giphy.gif" width="170"/></a>
-</div>
-<br></br>
-I have experience in a wide range of projects, including designing chips using Verilog and exploring NLP and Computer Vision using Python. 
-
-<p align="center">
- I'm also skilled in software engineering using Python and Java, and have a background in data modelling and querying with MySQL, XML, JSON, and SPARQL. 
- 
-<!--   I am eager to continue growing and learning as a developer. Feel free to browse my work and reach out for collaboration opportunities. -->
-  </p>
-  <br></br>
-<p align="center">
-   <a href="https://www.linkedin.com/in/yazhuo-cao-012322216">
-    <img src="icons/icons8-linkedin-circled.svg" width=55 height=55> 
-  </a>
- <a href="mailto:yazhuo.cao@gmail.com">
-    <img src="icons/icons8-mail-48.png" width=55 height=55>
-  </a>
+  PhD Candidate in Computer Science - King's College London
 </p>
 
-<h2 align="center">
-  🛠 Languages and Tools
-</h2>
-
 <div align="center">
-  <!-- https://icons8.com/icons -->
-  <a href="https://www.java.com/en/"><img src="icons/icons8-java.svg" width=65 height=65></a>
-  <a href="https://www.python.org/"><img src="icons/icons8-python.svg" width=65 height=65></a>
-  <a href="https://www.verilog.com/"><img src="icons/verilog.png" width=65 height=65></a>
-  <a href="https://www.mysql.com"><img src="icons/icons8-mysql-logo.svg" width=65 height=65></a>
-  <a href="https://www.w3.org/RDF/"><img src="icons/rdf%20format.svg" width=65 height=65></a>
+  <a href="https://www.manchester.ac.uk"><img src="https://media.giphy.com/media/7OQpC4XSFSNpuyCDNU/giphy.gif" width="170"/></a>
 </div>
 
-<div align="center">
-  <a href="https://www.opengl.org"><img src="icons/Opengl-logo.svg" width=65 height=65></a>
-  <a href="https://opencv.org"><img src="icons/icons8-opencv.svg" width=65 height=65></a>
-  <a href="https://git-scm.com"><img src="icons/icons8-git-96.png" width=65 height=65></a>
-  <a href="https://www.docker.com/"><img src="icons/icons8-docker-logo-48.png" height=65></a>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/yazhuo-cao-012322216">LinkedIn</a> ·
+  <a href="https://scholar.google.com/citations?hl=en&user=jjjaXWkAAAAJ">Google Scholar</a> ·
+  <a href="https://conf.researchr.org/profile/conf/yazhuocao">Researchr</a> ·
+  <a href="mailto:yazhuo.cao@gmail.com">Email</a>
+</p>
+
+<p>
+  I test and optimise machine learning systems, LLMs and quantum software, using fuzzing, differential and metamorphic testing, and search-based optimisation.
+</p>
+
+<h2>🔬 Research</h2>
+
+<ul>
+  <li><b>Fuzzing ML infrastructure.</b> I designed and built a Python/R fuzzing framework. Over 34,000+ CPU-hours of fuzzing it found 11 issues in R, XGBoost, rpart and scikit-learn, and maintainers have fixed 5 of them.</li>
+  <li><b>Testing quantum simulators.</b> I co-authored a grammar-based differential-testing framework for Amazon Braket, Qiskit and Quantastica (<a href="https://github.com/GloC99/fuzzingQuantumSimulator">code</a>).</li>
+  <li><b>Cheaper LLMs and coding agents.</b> I co-authored SkillMOO, which optimises coding-agent skills for pass rate and inference cost, and a search-based mixed-precision quantisation method that cut memory by 40 to 43% on Mistral-7B, Qwen3-8B and Qwen3-14B.</li>
+  <li><b>Greener software engineering.</b> I co-authored GreenAFL, an energy-aware fuzzer, and HotCat, a feature-selection framework for hotfix bug classification.</li>
+</ul>
+
+<p>I have also reviewed code artefacts for the ECOOP Artefact Evaluation Committee.</p>
+
+<h2>📄 Publications</h2>
+
+<ul>
+  <!-- <li><b>Y. Cao</b>, A. Dakhama, K. Even-Mendoza, D.A. Kelly, H. Menéndez. <i>Fuzzing the Gut of Machine Learning.</i> Future Generation Computer Systems, under review.</li> -->
+  <li>J. Gong, R. Gu, Z. Fei, <b>Y. Cao</b>, L. Twist, A. Geiger, S. Han, D. Sobania, F. Sarro, J.M. Zhang. <a href="https://arxiv.org/abs/2604.09297"><i>SkillMOO: Multi-objective Optimization of Agent Skills for Software Engineering.</i></a> ASE 2026 (NIER track), Munich.</li>
+  <li>E. Alba, <b>Y. Cao</b>, H. Menéndez. <a href="https://kclpure.kcl.ac.uk/portal/en/publications/reducing-llms-by-searching-heterogeneous-quantizations/"><i>Reducing LLMs by Searching Heterogeneous Quantizations.</i></a> SSBSE 2026, Montréal.</li>
+  <li>A. Ercevik, A. Dakhama, M. Navaratnarajah, <b>Y. Cao</b>, L. Fernandes. <a href="https://arxiv.org/abs/2510.25665"><i>Fuzz Smarter, Not Harder: Towards Greener Fuzzing with GreenAFL.</i></a> SSBSE 2025.</li>
+  <li>L. de la Cal, <b>Y. Cao</b>, A. Ercevik, G. Pinna, L. Twist, D. Williams, K. Even-Mendoza, W. Langdon, H. Menéndez, F. Sarro. <a href="https://kclpure.kcl.ac.uk/portal/en/publications/hotcat-green-and-effective-feature-selection-for-hotfix-bug-taxon/"><i>HotCat: Green and Effective Feature Selection toward Hotfix Bug Taxonomy.</i></a> SSBSE 2025.</li>
+  <li>D. Blackwell, J. Petke, <b>Y. Cao</b>, A. Bensoussan. <a href="https://doi.org/10.1007/978-3-031-64573-0_6"><i>Fuzzing-Based Differential Testing for Quantum Simulators.</i></a> SSBSE 2024, LNCS 14767, Springer.</li>
+</ul>
+
+<h2>📝 Code</h2>
+
+<table>
+  <tr><th>Repository</th><th>What it is</th></tr>
+  <tr><td><a href="https://github.com/GloC99/fuzzingQuantumSimulator">fuzzingQuantumSimulator</a></td><td>Artefact of the SSBSE 2024 paper: grammar-based differential testing of quantum simulators with AFL++ and OpenQASM 3</td></tr>
+  <tr><td><a href="https://github.com/GloC99/Question-Classifier">Question-Classifier</a></td><td>Question-type classifier in PyTorch, with BiLSTM and bag-of-words models and GloVe embeddings</td></tr>
+  <tr><td><a href="https://github.com/GloC99/SMA-Text-Mining">SMA-Text-Mining</a></td><td>Text-mining project in Jupyter notebooks</td></tr>
+  <tr><td><a href="https://github.com/GloC99/Reports-and-Presentations">Reports-and-Presentations</a></td><td>Reports from NLP, computer vision and machine learning projects</td></tr>
+</table>
+
+<h2>🛠 Languages and Tools</h2>
+
+<p>
+  <b>Languages:</b> Python (primary), R, Java, C++, SQL<br/>
+  <b>ML:</b> PyTorch, Hugging Face Transformers, scikit-learn, XGBoost<br/>
+  <b>Testing:</b> AFL++, differential and metamorphic testing, NSGA-II<br/>
+  <b>Quantum:</b> Qiskit, Cirq, PennyLane, Amazon Braket, OpenQASM<br/>
+  <b>Engineering:</b> Git, Docker, CI/CD
+</p>
+
+<!-- <h1 align="center">🎉 Credit</h1>
+
+<p>Gif from <a href="https://giphy.com/stickers/">Giphy</a></p>
 
 <div align="center">
-  <a href="https://jupyter.org"><img src="icons/icons8-jupyter.svg" width=65 height=65></a>
-  <a href="https://www.xilinx.com/products/design-tools/ise-design-suite.html"><img src="icons/XilinxISE_DS_Logo.jpg" height=65></a>
-</div>
-
-<div align="center">
-  <a href="https://azure.microsoft.com"><img src="icons/Microsoft_Azure-Logo.wine.png" height=65></a>
-</div>
-
-<h2 align="center">
-  📝 Projects
-</h2>
-
-<div align="center">
-  
-<a href="https://github.com/GloC99/Bioschemas-Validator"> <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=GloC99&repo=Bioschemas-Validator&show_owner=true&theme=buefy" /></a>
-  
-  
-  <a href="https://github.com/GloC99/Reports-and-Presentations"> <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=GloC99&repo=Reports-and-Presentations&show_owner=true&theme=buefy" /></a>
-</div>
+  <a href="https://github.com/YechengChu/YechengChu"><img src="https://media.giphy.com/media/7ah0382wGac1Qtv0f7/giphy.gif" width="300"/></a>
+</div> -->
 
 
 <h1 align="center">
@@ -111,24 +85,18 @@ Powered by [Anuraghazra's GitHub Readme Stats](https://github.com/anuraghazra/gi
 
 Icons by <a target="_blank" href="https://icons8.com">Icons8</a>
 
-Gif from [Giphy](https://giphy.com/stickers/)
-
-
-<div id="header" align="center">
+GIF from [Giphy](https://giphy.com/stickers/)
+<!-- <div id="header" align="center">
   <a href="https://github.com/YechengChu/YechengChu"><img src="https://media.giphy.com/media/7ah0382wGac1Qtv0f7/giphy.gif" width="300"/></a>
 </div>
-
-<!--
-**GloC99/GloC99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
+<!-- <img width="480" height="378" alt="image" src="https://github.com/user-attachments/assets/a2d7bb8d-3a07-4946-bfb9-d31cc0b1a7ff" />  -->
+
+<div id="header" align="center">
+  <a href="https://github.com/YechengChu/YechengChu"><img src="https://github.com/user-attachments/assets/a2d7bb8d-3a07-4946-bfb9-d31cc0b1a7ff" width="300"/></a>
+</div>
+
+<!-- <div align="center">
+  <a href="https://github.com/YechengChu/YechengChu"><img src="icons/footer.gif" width="300"/></a>
+</div> -->
+
